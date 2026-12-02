@@ -1,0 +1,185 @@
+{
+  "status": "ARCHIVED / SUPERSEDED - Gender-INCLUSIVE model (13 features incl. sex). These numbers do NOT describe the current model. Kept only for comparison. Do not cite as current results.",
+  "archived_on": "2026-12-02",
+  "original_file": "models/metrics.json",
+  "generated_at": "2026-10-27T15:58:43",
+  "library_versions": {
+    "scikit-learn": "1.5.2"
+  },
+  "dataset": {
+    "file": "data/processed.cleveland.data",
+    "source": "UCI Machine Learning Repository - Heart Disease (Cleveland database)",
+    "rows": 303,
+    "features": 13,
+    "missing_values_per_column": {
+      "age": 0,
+      "sex": 0,
+      "cp": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "fbs": 0,
+      "restecg": 0,
+      "thalach": 0,
+      "exang": 0,
+      "oldpeak": 0,
+      "slope": 0,
+      "ca": 4,
+      "thal": 2
+    },
+    "rows_with_any_missing": 6,
+    "duplicate_rows": 0,
+    "raw_label_counts": {
+      "0": 164,
+      "1": 55,
+      "2": 36,
+      "3": 35,
+      "4": 13
+    },
+    "binary_target_counts": {
+      "0": 164,
+      "1": 139
+    }
+  },
+  "split": {
+    "test_size": 0.2,
+    "stratified": true,
+    "random_state": 42,
+    "train_rows": 242,
+    "test_rows": 61
+  },
+  "cross_validation_train_only": {
+    "accuracy_mean": 0.8428571428571429,
+    "accuracy_std": 0.01759731607035055,
+    "roc_auc_mean": 0.9065251173946827,
+    "roc_auc_std": 0.019424073781774385
+  },
+  "logistic_regression_test": {
+    "threshold": 0.5,
+    "n_samples": 61,
+    "accuracy": 0.8688524590163934,
+    "precision": 0.8125,
+    "recall_sensitivity": 0.9285714285714286,
+    "specificity": 0.8181818181818182,
+    "f1": 0.8666666666666667,
+    "roc_auc": 0.9577922077922079,
+    "confusion_matrix": {
+      "tn": 27,
+      "fp": 6,
+      "fn": 2,
+      "tp": 26
+    },
+    "roc_curve": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.030303030303030304,
+        0.030303030303030304,
+        0.18181818181818182,
+        0.18181818181818182,
+        0.30303030303030304,
+        0.30303030303030304,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.03571428571428571,
+        0.2857142857142857,
+        0.2857142857142857,
+        0.8928571428571429,
+        0.8928571428571429,
+        0.9642857142857143,
+        0.9642857142857143,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "random_forest_test": {
+    "threshold": 0.5,
+    "n_samples": 61,
+    "accuracy": 0.8852459016393442,
+    "precision": 0.8181818181818182,
+    "recall_sensitivity": 0.9642857142857143,
+    "specificity": 0.8181818181818182,
+    "f1": 0.8852459016393442,
+    "roc_auc": 0.9388528138528138,
+    "confusion_matrix": {
+      "tn": 27,
+      "fp": 6,
+      "fn": 1,
+      "tp": 27
+    },
+    "roc_curve": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.030303030303030304,
+        0.030303030303030304,
+        0.030303030303030304,
+        0.030303030303030304,
+        0.06060606060606061,
+        0.06060606060606061,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.15151515151515152,
+        0.15151515151515152,
+        0.15151515151515152,
+        0.15151515151515152,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.45454545454545453,
+        0.5151515151515151,
+        0.696969696969697,
+        0.7575757575757576,
+        0.7878787878787878,
+        0.9090909090909091,
+        0.9393939393939394,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.03571428571428571,
+        0.14285714285714285,
+        0.17857142857142858,
+        0.21428571428571427,
+        0.2857142857142857,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.75,
+        0.75,
+        0.7857142857142857,
+        0.7857142857142857,
+        0.8571428571428571,
+        0.9285714285714286,
+        0.9642857142857143,
+        0.9642857142857143,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "global_shap_importance": {
+    "ca": 1.1781,
+    "sex": 0.6874,
+    "cp": 0.656,
+    "thal": 0.609,
+    "slope": 0.5279,
+    "thalach": 0.3054,
+    "exang": 0.2769,
+    "trestbps": 0.2445,
+    "restecg": 0.1864,
+    "oldpeak": 0.1804,
+    "chol": 0.1642,
+    "fbs": 0.0784,
+    "age": 0.0633
+  }
+}

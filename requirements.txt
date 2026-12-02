@@ -1,0 +1,11 @@
+# Pinned versions tested with Python 3.12. pyarrow is pinned because newer
+# versions require NumPy 2.x, which conflicts with numpy==1.26.4.
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+shap==0.46.0
+streamlit==1.40.2
+matplotlib==3.9.2
+joblib==1.4.2
+pytest==8.3.3
+pyarrow==17.0.0
